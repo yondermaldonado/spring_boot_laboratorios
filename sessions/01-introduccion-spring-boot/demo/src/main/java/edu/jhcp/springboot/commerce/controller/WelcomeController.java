@@ -59,9 +59,9 @@ public class WelcomeController {
     public List<Map<String, Object>> catalog (){
         logger.info("Catálogo de productos");
         List<Map<String, Object>> hola = List.of(
-                Map.of("id", 1, "name","Arroz", "available", true),
-                Map.of("id", 2, "name","Pan", "available", true),
-                Map.of("id", 3, "name","Cebolla", "available", true));
+                Map.of("id", 1, "name","Arroz", "available", true, "precio", 12),
+                Map.of("id", 2, "name","Pan", "available", true, "precio", 13),
+                Map.of("id", 3, "name","Cebolla", "available", true, "precio", 14));
 
         return hola;
 
