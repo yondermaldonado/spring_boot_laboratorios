@@ -32,4 +32,11 @@ public class ProductController {
         }
         return ResponseEntity.notFound().build(); // 404 sin cuerpo, sin manejo global todavía.
     }
+
+    @GetMapping("/by-name")
+    public List<Product> findByName(
+            @RequestParam("name") String name) {
+
+        return productService.findByName(name);
+    }
 }

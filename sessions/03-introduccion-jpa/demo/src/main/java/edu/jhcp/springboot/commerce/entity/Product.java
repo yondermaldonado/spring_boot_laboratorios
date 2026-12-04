@@ -7,6 +7,7 @@ import java.math.BigDecimal;
 @Table(name = "products")
 public class Product {
 
+    // PK: identifica de manera única al producto.
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -23,6 +24,8 @@ public class Product {
     // Muchos productos pertenecen a una categoría: N:1 desde este lado.
     // EAGER es el valor predeterminado de ManyToOne, aquí explícito para la introducción.
     // Carga la categoría para mostrarla en JSON; no es una regla universal de rendimiento.
+
+    // FK: permite relacionar el producto con su categoría.
     @ManyToOne(optional = false, fetch = FetchType.EAGER)
     @JoinColumn(name = "category_id", nullable = false)
     private Category category;

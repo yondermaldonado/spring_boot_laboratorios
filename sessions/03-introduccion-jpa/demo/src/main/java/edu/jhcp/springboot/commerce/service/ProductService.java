@@ -28,4 +28,8 @@ public class ProductService {
         // Optional vacío indica que no hay producto; no llamar get() sin comprobarlo.
         return productRepository.findById(id);
     }
+
+    public List<Product> findByName(String name) {
+        return productRepository.findByName(name);
+    }
 }

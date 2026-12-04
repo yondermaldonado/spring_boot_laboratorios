@@ -10,4 +10,7 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 
     // category.id es una propiedad anidada. El guion bajo separa ambos niveles.
     List<Product> findByCategory_IdOrderByIdAsc(Long categoryId);
+
+    // Buscar productos por nombre exacto.
+    List<Product> findByName(String name);
 }
