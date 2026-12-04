@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7d1514fa-113b-4982-ac5a-f0e2bfdeb235" name="Changes" comment="feat: lab session 3" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;yondermaldonado&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/yondermaldonado/spring_boot_laboratorios.git&quot;,
+    &quot;accountId&quot;: &quot;6b239689-9344-4c87-9d06-0ea1f09e1a7f&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000002678818111" />
+      <entry key="MS500" value="1.085628346957706" />
+      <entry key="S2" value="1.9087015799079858" />
+      <entry key="S5" value="2.9186752820280404" />
+      <entry key="S10" value="3.684322974043315" />
+      <entry key="S30" value="4.482693287156998" />
+      <entry key="S60" value="4.892698325732165" />
+      <entry key="M2" value="5.677061923087315" />
+      <entry key="M5" value="7.062047274741262" />
+      <entry key="M10" value="7.88261661469744" />
+      <entry key="M15" value="8.217326177434883" />
+      <entry key="M30" value="8.588430003294247" />
+      <entry key="H1" value="8.78888497557022" />
+      <entry key="H2" value="8.89307441160113" />
+      <entry key="H4" value="8.946190636490758" />
+      <entry key="D1" value="8.990983246973498" />
+      <entry key="W1" value="8.998710698904329" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9726574295755671" />
+      <entry key="MS500" value="1.0788870548865868" />
+      <entry key="S2" value="1.9047512764654035" />
+      <entry key="S5" value="2.916166629137212" />
+      <entry key="S10" value="3.682718931570018" />
+      <entry key="S30" value="4.481984098813496" />
+      <entry key="S60" value="4.891749056235011" />
+      <entry key="M2" value="5.675436720210313" />
+      <entry key="M5" value="7.060489497033736" />
+      <entry key="M10" value="7.881563311459531" />
+      <entry key="M15" value="8.21654905762361" />
+      <entry key="M30" value="8.587999847495402" />
+      <entry key="H1" value="8.788658652487506" />
+      <entry key="H2" value="8.892958326360109" />
+      <entry key="H4" value="8.946131848459911" />
+      <entry key="D1" value="8.99097334418893" />
+      <entry key="W1" value="8.998709281638346" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N1PnR6eK1rMKq3XEzZx5UeVg2l" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.DemoApplication.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/camper/spring_boot_laboratorioss/sessions/03-introduccion-jpa",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7d1514fa-113b-4982-ac5a-f0e2bfdeb235" name="Changes" comment="" />
+      <created>1796411766563</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796411766563</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="feat: lab session 3" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: lab session 3" />
+  </component>
+</project>
